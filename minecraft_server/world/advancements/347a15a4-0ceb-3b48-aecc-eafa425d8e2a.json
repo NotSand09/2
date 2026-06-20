@@ -218,26 +218,34 @@
   "minecraft:adventure/adventuring_time": {
     "criteria": {
       "minecraft:cold_ocean": "2026-06-18 05:01:23 +0000",
-      "minecraft:flower_forest": "2026-06-18 03:10:25 +0000",
-      "minecraft:beach": "2026-06-18 03:06:07 +0000",
-      "minecraft:dark_forest": "2026-06-18 11:33:29 +0000",
+      "minecraft:snowy_slopes": "2026-06-20 05:34:05 +0000",
       "minecraft:forest": "2026-06-18 09:38:47 +0000",
-      "minecraft:river": "2026-06-18 03:06:04 +0000",
-      "minecraft:lukewarm_ocean": "2026-06-19 05:34:10 +0000",
+      "minecraft:taiga": "2026-06-20 05:35:04 +0000",
       "minecraft:lush_caves": "2026-06-18 12:29:24 +0000",
-      "minecraft:dripstone_caves": "2026-06-18 08:35:03 +0000",
       "minecraft:deep_cold_ocean": "2026-06-19 08:06:48 +0000",
-      "minecraft:old_growth_birch_forest": "2026-06-18 09:39:27 +0000",
+      "minecraft:frozen_ocean": "2026-06-20 05:51:02 +0000",
       "minecraft:frozen_river": "2026-06-18 06:10:30 +0000",
       "minecraft:ocean": "2026-06-18 08:01:34 +0000",
       "minecraft:sunflower_plains": "2026-06-18 03:10:15 +0000",
-      "minecraft:swamp": "2026-06-18 02:54:27 +0000",
       "minecraft:birch_forest": "2026-06-19 05:52:38 +0000",
       "minecraft:windswept_hills": "2026-06-18 03:13:09 +0000",
       "minecraft:snowy_beach": "2026-06-18 05:13:54 +0000",
-      "minecraft:savanna": "2026-06-18 08:45:22 +0000",
       "minecraft:bamboo_jungle": "2026-06-19 06:38:03 +0000",
       "minecraft:windswept_savanna": "2026-06-18 03:13:41 +0000",
+      "minecraft:flower_forest": "2026-06-18 03:10:25 +0000",
+      "minecraft:beach": "2026-06-18 03:06:07 +0000",
+      "minecraft:dark_forest": "2026-06-18 11:33:29 +0000",
+      "minecraft:sparse_jungle": "2026-06-20 07:35:01 +0000",
+      "minecraft:river": "2026-06-18 03:06:04 +0000",
+      "minecraft:lukewarm_ocean": "2026-06-19 05:34:10 +0000",
+      "minecraft:stony_shore": "2026-06-20 05:32:08 +0000",
+      "minecraft:dripstone_caves": "2026-06-18 08:35:03 +0000",
+      "minecraft:snowy_taiga": "2026-06-20 05:52:04 +0000",
+      "minecraft:old_growth_birch_forest": "2026-06-18 09:39:27 +0000",
+      "minecraft:deep_dark": "2026-06-20 06:12:18 +0000",
+      "minecraft:swamp": "2026-06-18 02:54:27 +0000",
+      "minecraft:grove": "2026-06-20 05:34:08 +0000",
+      "minecraft:savanna": "2026-06-18 08:45:22 +0000",
       "minecraft:plains": "2026-06-18 03:07:05 +0000"
     },
     "done": false
@@ -818,32 +826,41 @@
       "muskeg": "2026-06-18 06:16:50 +0000",
       "woodland": "2026-06-19 05:35:05 +0000",
       "dryland": "2026-06-19 05:09:14 +0000",
+      "end_corruption": "2026-06-20 09:26:16 +0000",
       "snowblossom_grove": "2026-06-18 09:20:41 +0000",
+      "old_growth_dead_forest": "2026-06-20 06:24:12 +0000",
+      "lush_desert": "2026-06-20 07:38:14 +0000",
       "redwood_forest": "2026-06-18 14:11:38 +0000",
       "scrubland": "2026-06-18 08:11:52 +0000",
       "visceral_heap": "2026-06-19 14:06:45 +0000",
+      "end_wilds": "2026-06-20 09:25:40 +0000",
       "aspen_glade": "2026-06-18 06:58:38 +0000",
       "dune_beach": "2026-06-18 06:50:14 +0000",
       "erupting_inferno": "2026-06-19 14:29:08 +0000",
+      "floodplain": "2026-06-20 07:37:04 +0000",
       "seasonal_forest": "2026-06-18 05:00:23 +0000",
       "highland": "2026-06-18 09:21:01 +0000",
       "pasture": "2026-06-18 06:50:00 +0000",
       "rocky_rainforest": "2026-06-19 06:37:52 +0000",
       "marsh": "2026-06-18 02:57:35 +0000",
+      "end_reef": "2026-06-20 09:28:36 +0000",
       "cold_desert": "2026-06-18 06:16:27 +0000",
       "old_growth_woodland": "2026-06-19 05:10:01 +0000",
+      "crystalline_chasm": "2026-06-20 07:03:27 +0000",
       "fir_clearing": "2026-06-18 09:11:34 +0000",
       "prairie": "2026-06-18 03:16:31 +0000",
       "grassland": "2026-06-18 11:34:55 +0000",
       "snowy_fir_clearing": "2026-06-18 06:25:31 +0000",
       "snowy_coniferous_forest": "2026-06-18 09:19:54 +0000",
       "tundra": "2026-06-18 06:10:20 +0000",
+      "withered_abyss": "2026-06-20 08:46:30 +0000",
       "gravel_beach": "2026-06-18 05:03:39 +0000",
       "glowing_grotto": "2026-06-18 12:04:12 +0000",
       "origin_valley": "2026-06-19 08:06:18 +0000",
       "undergrowth": "2026-06-19 11:47:34 +0000",
       "overgrown_greens": "2026-06-18 11:57:01 +0000",
       "mediterranean_forest": "2026-06-18 08:48:33 +0000",
+      "rainforest": "2026-06-20 07:36:29 +0000",
       "crag": "2026-06-18 06:50:40 +0000",
       "snowy_maple_woods": "2026-06-18 09:20:30 +0000",
       "coniferous_forest": "2026-06-18 09:05:06 +0000"
@@ -2386,10 +2403,17 @@
       "minecraft:skeleton": "2026-06-18 04:47:10 +0000",
       "minecraft:witch": "2026-06-19 06:23:10 +0000",
       "minecraft:wither_skeleton": "2026-06-19 11:48:52 +0000",
+      "minecraft:ghast": "2026-06-20 08:57:12 +0000",
+      "minecraft:ender_dragon": "2026-06-20 08:00:04 +0000",
+      "minecraft:hoglin": "2026-06-20 14:04:06 +0000",
+      "minecraft:shulker": "2026-06-20 08:14:21 +0000",
       "minecraft:cave_spider": "2026-06-18 06:14:59 +0000",
+      "minecraft:piglin": "2026-06-20 06:55:44 +0000",
       "minecraft:silverfish": "2026-06-18 08:59:41 +0000",
       "minecraft:enderman": "2026-06-19 07:29:17 +0000",
+      "minecraft:magma_cube": "2026-06-20 09:03:38 +0000",
       "minecraft:spider": "2026-06-18 06:25:51 +0000",
+      "minecraft:piglin_brute": "2026-06-20 08:52:29 +0000",
       "minecraft:zombie": "2026-06-18 03:05:13 +0000",
       "minecraft:creeper": "2026-06-18 06:32:01 +0000",
       "minecraft:drowned": "2026-06-19 04:49:51 +0000",
@@ -2409,7 +2433,8 @@
       "cooked_mutton": "2026-06-18 03:09:16 +0000",
       "cooked_cod": "2026-06-18 06:18:27 +0000",
       "cooked_beef": "2026-06-18 04:59:51 +0000",
-      "baked_potato": "2026-06-19 14:28:23 +0000"
+      "baked_potato": "2026-06-19 14:28:23 +0000",
+      "carrot": "2026-06-20 04:51:15 +0000"
     },
     "done": false
   },
@@ -8701,9 +8726,11 @@
     "criteria": {
       "minecraft:crimson_forest": "2026-06-19 11:47:39 +0000",
       "minecraft:nether_wastes": "2026-06-19 11:46:38 +0000",
-      "minecraft:soul_sand_valley": "2026-06-19 11:46:16 +0000"
+      "minecraft:soul_sand_valley": "2026-06-19 11:46:16 +0000",
+      "minecraft:basalt_deltas": "2026-06-20 07:17:15 +0000",
+      "minecraft:warped_forest": "2026-06-20 07:15:17 +0000"
     },
-    "done": false
+    "done": true
   },
   "minecraft:nether/find_fortress": {
     "criteria": {
@@ -8759,63 +8786,15 @@
     },
     "done": true
   },
-  "minecraft:recipes/combat/netherite_chestplate_smithing": {
+  "farmersdelight:recipes/food/steak_and_potatoes": {
     "criteria": {
-      "has_netherite_ingot": "2026-06-19 15:01:33 +0000"
+      "has_baked_potato": "2026-06-19 12:51:04 +0000"
     },
     "done": true
   },
-  "minecraft:recipes/misc/netherite_scrap_from_blasting": {
+  "farmersdelight:recipes/food/stuffed_potato": {
     "criteria": {
-      "has_ancient_debris": "2026-06-19 14:09:21 +0000"
-    },
-    "done": true
-  },
-  "minecraft:recipes/decorations/blackstone_wall": {
-    "criteria": {
-      "has_blackstone": "2026-06-19 14:08:48 +0000"
-    },
-    "done": true
-  },
-  "extradelight:recipes/decorations/jungle_knife_block": {
-    "criteria": {
-      "jungle_knife_block": "2026-06-19 15:15:23 +0000"
-    },
-    "done": true
-  },
-  "biomesoplenty:recipes/misc/magenta_dye_from_wildflower": {
-    "criteria": {
-      "has_wildflower": "2026-06-19 15:12:22 +0000"
-    },
-    "done": true
-  },
-  "extradelight:recipes/food/pestle_blackstone": {
-    "criteria": {
-      "Recipes": "2026-06-19 14:08:48 +0000"
-    },
-    "done": true
-  },
-  "minecraft:recipes/building_blocks/polished_blackstone_brick_stairs_from_blackstone_stonecutting": {
-    "criteria": {
-      "has_blackstone": "2026-06-19 14:08:48 +0000"
-    },
-    "done": true
-  },
-  "minecraft:recipes/misc/netherite_ingot": {
-    "criteria": {
-      "has_netherite_scrap": "2026-06-19 15:00:59 +0000"
-    },
-    "done": true
-  },
-  "minecraft:recipes/building_blocks/jungle_stairs": {
-    "criteria": {
-      "has_planks": "2026-06-19 13:58:49 +0000"
-    },
-    "done": true
-  },
-  "minecraft:recipes/combat/netherite_helmet_smithing": {
-    "criteria": {
-      "has_netherite_ingot": "2026-06-19 15:01:33 +0000"
+      "has_baked_potato": "2026-06-19 12:51:04 +0000"
     },
     "done": true
   },
@@ -8825,33 +8804,27 @@
     },
     "done": true
   },
-  "minecraft:recipes/redstone/comparator": {
+  "create_aquatic_ambitions:recipes/misc/crafting/materials/prismarine_alloy": {
     "criteria": {
-      "has_quartz": "2026-06-19 14:07:24 +0000"
+      "has_item": "2026-06-19 13:43:55 +0000"
     },
     "done": true
   },
-  "minecraft:recipes/building_blocks/quartz_stairs": {
+  "create:recipes/misc/crafting/materials/copper_ingot": {
     "criteria": {
-      "has_quartz_block": "2026-06-19 14:48:27 +0000"
-    },
-    "done": true
-  },
-  "farmersdelight:recipes/combat/netherite_knife_smithing": {
-    "criteria": {
-      "has_netherite_ingot": "2026-06-19 15:01:33 +0000"
-    },
-    "done": true
-  },
-  "minecraft:recipes/building_blocks/blackstone_stairs": {
-    "criteria": {
-      "has_blackstone": "2026-06-19 14:08:48 +0000"
+      "has_item": "2026-06-19 13:43:55 +0000"
     },
     "done": true
   },
   "createaddition:recipes/misc/crafting/electrum_ingot_from_nugget": {
     "criteria": {
       "has_electrum_nugget": "2026-06-19 13:44:13 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/jungle_stairs": {
+    "criteria": {
+      "has_planks": "2026-06-19 13:58:49 +0000"
     },
     "done": true
   },
@@ -8867,27 +8840,9 @@
     },
     "done": true
   },
-  "minecraft:recipes/building_blocks/polished_blackstone_brick_slab_from_blackstone_stonecutting": {
-    "criteria": {
-      "has_blackstone": "2026-06-19 14:08:48 +0000"
-    },
-    "done": true
-  },
-  "create_aquatic_ambitions:recipes/misc/crafting/materials/prismarine_alloy": {
-    "criteria": {
-      "has_item": "2026-06-19 13:43:55 +0000"
-    },
-    "done": true
-  },
   "minecraft:recipes/decorations/jungle_fence": {
     "criteria": {
       "has_planks": "2026-06-19 13:58:49 +0000"
-    },
-    "done": true
-  },
-  "minecraft:recipes/building_blocks/chiseled_quartz_block_from_quartz_block_stonecutting": {
-    "criteria": {
-      "has_quartz_block": "2026-06-19 14:48:27 +0000"
     },
     "done": true
   },
@@ -8897,33 +8852,39 @@
     },
     "done": true
   },
-  "minecraft:recipes/combat/netherite_leggings_smithing": {
+  "minecraft:recipes/redstone/jungle_pressure_plate": {
     "criteria": {
-      "has_netherite_ingot": "2026-06-19 15:01:33 +0000"
+      "has_planks": "2026-06-19 13:58:49 +0000"
     },
     "done": true
   },
-  "minecraft:recipes/building_blocks/quartz_pillar_from_quartz_block_stonecutting": {
+  "minecraft:recipes/redstone/jungle_door": {
     "criteria": {
-      "has_quartz_block": "2026-06-19 14:48:27 +0000"
+      "has_planks": "2026-06-19 13:58:49 +0000"
     },
     "done": true
   },
-  "extradelight:recipes/decorations/jungle_spice_rack_full": {
+  "minecraft:recipes/building_blocks/jungle_slab": {
     "criteria": {
-      "jungle_spice_rack_full": "2026-06-19 15:15:23 +0000"
+      "has_planks": "2026-06-19 13:58:49 +0000"
     },
     "done": true
   },
-  "minecraft:recipes/building_blocks/quartz_pillar": {
+  "minecraft:recipes/redstone/jungle_button": {
     "criteria": {
-      "has_quartz_block": "2026-06-19 14:48:27 +0000"
+      "has_planks": "2026-06-19 13:58:49 +0000"
     },
     "done": true
   },
-  "minecraft:recipes/decorations/lodestone": {
+  "minecraft:recipes/redstone/jungle_fence_gate": {
     "criteria": {
-      "has_netherite_ingot": "2026-06-19 15:01:33 +0000"
+      "has_planks": "2026-06-19 13:58:49 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/redstone/comparator": {
+    "criteria": {
+      "has_quartz": "2026-06-19 14:07:24 +0000"
     },
     "done": true
   },
@@ -8933,27 +8894,57 @@
     },
     "done": true
   },
-  "create:recipes/misc/crafting/materials/copper_ingot": {
+  "minecraft:recipes/building_blocks/diorite": {
     "criteria": {
-      "has_item": "2026-06-19 13:43:55 +0000"
+      "has_quartz": "2026-06-19 14:07:24 +0000"
     },
     "done": true
   },
-  "minecraft:recipes/building_blocks/netherite_block": {
+  "minecraft:recipes/building_blocks/granite": {
     "criteria": {
-      "has_netherite_ingot": "2026-06-19 15:01:33 +0000"
+      "has_quartz": "2026-06-19 14:07:24 +0000"
     },
     "done": true
   },
-  "minecraft:recipes/tools/netherite_shovel_smithing": {
+  "minecraft:recipes/building_blocks/quartz_block": {
     "criteria": {
-      "has_netherite_ingot": "2026-06-19 15:01:33 +0000"
+      "has_quartz": "2026-06-19 14:07:24 +0000"
     },
     "done": true
   },
-  "minecraft:recipes/building_blocks/quartz_bricks_from_quartz_block_stonecutting": {
+  "minecraft:recipes/redstone/observer": {
     "criteria": {
-      "has_quartz_block": "2026-06-19 14:48:27 +0000"
+      "has_quartz": "2026-06-19 14:07:24 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/blackstone_wall": {
+    "criteria": {
+      "has_blackstone": "2026-06-19 14:08:48 +0000"
+    },
+    "done": true
+  },
+  "extradelight:recipes/food/pestle_blackstone": {
+    "criteria": {
+      "Recipes": "2026-06-19 14:08:48 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/polished_blackstone_brick_stairs_from_blackstone_stonecutting": {
+    "criteria": {
+      "has_blackstone": "2026-06-19 14:08:48 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/blackstone_stairs": {
+    "criteria": {
+      "has_blackstone": "2026-06-19 14:08:48 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/polished_blackstone_brick_slab_from_blackstone_stonecutting": {
+    "criteria": {
+      "has_blackstone": "2026-06-19 14:08:48 +0000"
     },
     "done": true
   },
@@ -8969,21 +8960,9 @@
     },
     "done": true
   },
-  "minecraft:recipes/redstone/jungle_pressure_plate": {
-    "criteria": {
-      "has_planks": "2026-06-19 13:58:49 +0000"
-    },
-    "done": true
-  },
   "minecraft:recipes/decorations/blackstone_wall_from_blackstone_stonecutting": {
     "criteria": {
       "has_blackstone": "2026-06-19 14:08:48 +0000"
-    },
-    "done": true
-  },
-  "extradelight:cactus_juice": {
-    "criteria": {
-      "cactus_juice": "2026-06-19 15:11:00 +0000"
     },
     "done": true
   },
@@ -8993,15 +8972,123 @@
     },
     "done": true
   },
-  "extradelight:recipes/food/jungle_food_display": {
+  "minecraft:recipes/building_blocks/polished_blackstone_bricks_from_blackstone_stonecutting": {
     "criteria": {
-      "jungle_food_display": "2026-06-19 15:15:23 +0000"
+      "has_blackstone": "2026-06-19 14:08:48 +0000"
     },
     "done": true
   },
-  "minecraft:recipes/combat/netherite_cleaver_smithing": {
+  "minecraft:recipes/building_blocks/polished_blackstone_stairs_from_blackstone_stonecutting": {
     "criteria": {
-      "has_netherite_ingot": "2026-06-19 15:01:33 +0000"
+      "has_blackstone": "2026-06-19 14:08:48 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/polished_blackstone_slab_from_blackstone_stonecutting": {
+    "criteria": {
+      "has_blackstone": "2026-06-19 14:08:48 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/blackstone_slab": {
+    "criteria": {
+      "has_blackstone": "2026-06-19 14:08:48 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/polished_blackstone_brick_wall_from_blackstone_stonecutting": {
+    "criteria": {
+      "has_blackstone": "2026-06-19 14:08:48 +0000"
+    },
+    "done": true
+  },
+  "biomesoplenty:recipes/decorations/blackstone_bulb": {
+    "criteria": {
+      "has_blackstone": "2026-06-19 14:08:48 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/polished_blackstone_wall_from_blackstone_stonecutting": {
+    "criteria": {
+      "has_blackstone": "2026-06-19 14:08:48 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/chiseled_polished_blackstone_from_blackstone_stonecutting": {
+    "criteria": {
+      "has_blackstone": "2026-06-19 14:08:48 +0000"
+    },
+    "done": true
+  },
+  "biomesoplenty:recipes/decorations/blackstone_spines": {
+    "criteria": {
+      "has_blackstone": "2026-06-19 14:08:48 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/blackstone_slab_from_blackstone_stonecutting": {
+    "criteria": {
+      "has_blackstone": "2026-06-19 14:08:48 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/polished_blackstone": {
+    "criteria": {
+      "has_blackstone": "2026-06-19 14:08:48 +0000"
+    },
+    "done": true
+  },
+  "biomesoplenty:recipes/decorations/blackstone_spines_from_blackstone_stonecutting": {
+    "criteria": {
+      "has_blackstone": "2026-06-19 14:08:48 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/netherite_scrap_from_blasting": {
+    "criteria": {
+      "has_ancient_debris": "2026-06-19 14:09:21 +0000"
+    },
+    "done": true
+  },
+  "minecraft:nether/obtain_ancient_debris": {
+    "criteria": {
+      "ancient_debris": "2026-06-19 14:09:21 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/netherite_scrap": {
+    "criteria": {
+      "has_ancient_debris": "2026-06-19 14:09:21 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/quartz_stairs": {
+    "criteria": {
+      "has_quartz_block": "2026-06-19 14:48:27 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/chiseled_quartz_block_from_quartz_block_stonecutting": {
+    "criteria": {
+      "has_quartz_block": "2026-06-19 14:48:27 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/quartz_pillar_from_quartz_block_stonecutting": {
+    "criteria": {
+      "has_quartz_block": "2026-06-19 14:48:27 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/quartz_pillar": {
+    "criteria": {
+      "has_quartz_block": "2026-06-19 14:48:27 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/quartz_bricks_from_quartz_block_stonecutting": {
+    "criteria": {
+      "has_quartz_block": "2026-06-19 14:48:27 +0000"
     },
     "done": true
   },
@@ -9017,105 +9104,33 @@
     },
     "done": true
   },
-  "farmersdelight:recipes/food/steak_and_potatoes": {
-    "criteria": {
-      "has_baked_potato": "2026-06-19 12:51:04 +0000"
-    },
-    "done": true
-  },
-  "extradelight:recipes/food/netherite_offset_spatula_smithing": {
-    "criteria": {
-      "has_netherite_ingot": "2026-06-19 15:01:33 +0000"
-    },
-    "done": true
-  },
-  "minecraft:recipes/building_blocks/polished_blackstone_bricks_from_blackstone_stonecutting": {
-    "criteria": {
-      "has_blackstone": "2026-06-19 14:08:48 +0000"
-    },
-    "done": true
-  },
-  "minecraft:nether/obtain_ancient_debris": {
-    "criteria": {
-      "ancient_debris": "2026-06-19 14:09:21 +0000"
-    },
-    "done": true
-  },
-  "minecraft:recipes/building_blocks/diorite": {
-    "criteria": {
-      "has_quartz": "2026-06-19 14:07:24 +0000"
-    },
-    "done": true
-  },
-  "minecraft:recipes/building_blocks/polished_blackstone_stairs_from_blackstone_stonecutting": {
-    "criteria": {
-      "has_blackstone": "2026-06-19 14:08:48 +0000"
-    },
-    "done": true
-  },
-  "minecraft:recipes/building_blocks/granite": {
-    "criteria": {
-      "has_quartz": "2026-06-19 14:07:24 +0000"
-    },
-    "done": true
-  },
-  "minecraft:adventure/trim_with_any_armor_pattern": {
-    "criteria": {
-      "armor_trimmed_minecraft:coast_armor_trim_smithing_template_smithing_trim": "2026-06-19 15:06:41 +0000"
-    },
-    "done": true
-  },
-  "minecraft:recipes/building_blocks/quartz_block": {
-    "criteria": {
-      "has_quartz": "2026-06-19 14:07:24 +0000"
-    },
-    "done": true
-  },
-  "minecraft:recipes/combat/netherite_boots_smithing": {
-    "criteria": {
-      "has_netherite_ingot": "2026-06-19 15:01:33 +0000"
-    },
-    "done": true
-  },
-  "extradelight:recipes/decorations/jungle_spice_rack": {
-    "criteria": {
-      "jungle_spice_rack": "2026-06-19 15:15:23 +0000"
-    },
-    "done": true
-  },
-  "minecraft:recipes/building_blocks/polished_blackstone_slab_from_blackstone_stonecutting": {
-    "criteria": {
-      "has_blackstone": "2026-06-19 14:08:48 +0000"
-    },
-    "done": true
-  },
-  "minecraft:recipes/tools/netherite_axe_smithing": {
-    "criteria": {
-      "has_netherite_ingot": "2026-06-19 15:01:33 +0000"
-    },
-    "done": true
-  },
-  "minecraft:recipes/building_blocks/blackstone_slab": {
-    "criteria": {
-      "has_blackstone": "2026-06-19 14:08:48 +0000"
-    },
-    "done": true
-  },
-  "minecraft:recipes/redstone/jungle_door": {
-    "criteria": {
-      "has_planks": "2026-06-19 13:58:49 +0000"
-    },
-    "done": true
-  },
-  "extradelight:recipes/food/netherite_spoon_smithing": {
-    "criteria": {
-      "has_netherite_ingot": "2026-06-19 15:01:33 +0000"
-    },
-    "done": true
-  },
   "minecraft:recipes/building_blocks/quartz_slab_from_stonecutting": {
     "criteria": {
       "has_quartz_block": "2026-06-19 14:48:27 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/quartz_stairs_from_quartz_block_stonecutting": {
+    "criteria": {
+      "has_quartz_block": "2026-06-19 14:48:27 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/smooth_quartz": {
+    "criteria": {
+      "has_quartz_block": "2026-06-19 14:48:27 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/chiseled_quartz_block": {
+    "criteria": {
+      "has_quartz_block": "2026-06-19 14:48:27 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/netherite_ingot": {
+    "criteria": {
+      "has_netherite_scrap": "2026-06-19 15:00:59 +0000"
     },
     "done": true
   },
@@ -9131,15 +9146,75 @@
     },
     "done": true
   },
-  "minecraft:recipes/building_blocks/jungle_slab": {
+  "minecraft:recipes/combat/netherite_chestplate_smithing": {
     "criteria": {
-      "has_planks": "2026-06-19 13:58:49 +0000"
+      "has_netherite_ingot": "2026-06-19 15:01:33 +0000"
     },
     "done": true
   },
-  "minecraft:recipes/decorations/polished_blackstone_brick_wall_from_blackstone_stonecutting": {
+  "minecraft:recipes/combat/netherite_helmet_smithing": {
     "criteria": {
-      "has_blackstone": "2026-06-19 14:08:48 +0000"
+      "has_netherite_ingot": "2026-06-19 15:01:33 +0000"
+    },
+    "done": true
+  },
+  "farmersdelight:recipes/combat/netherite_knife_smithing": {
+    "criteria": {
+      "has_netherite_ingot": "2026-06-19 15:01:33 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/combat/netherite_leggings_smithing": {
+    "criteria": {
+      "has_netherite_ingot": "2026-06-19 15:01:33 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/lodestone": {
+    "criteria": {
+      "has_netherite_ingot": "2026-06-19 15:01:33 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/netherite_block": {
+    "criteria": {
+      "has_netherite_ingot": "2026-06-19 15:01:33 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/tools/netherite_shovel_smithing": {
+    "criteria": {
+      "has_netherite_ingot": "2026-06-19 15:01:33 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/combat/netherite_cleaver_smithing": {
+    "criteria": {
+      "has_netherite_ingot": "2026-06-19 15:01:33 +0000"
+    },
+    "done": true
+  },
+  "extradelight:recipes/food/netherite_offset_spatula_smithing": {
+    "criteria": {
+      "has_netherite_ingot": "2026-06-19 15:01:33 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/combat/netherite_boots_smithing": {
+    "criteria": {
+      "has_netherite_ingot": "2026-06-19 15:01:33 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/tools/netherite_axe_smithing": {
+    "criteria": {
+      "has_netherite_ingot": "2026-06-19 15:01:33 +0000"
+    },
+    "done": true
+  },
+  "extradelight:recipes/food/netherite_spoon_smithing": {
+    "criteria": {
+      "has_netherite_ingot": "2026-06-19 15:01:33 +0000"
     },
     "done": true
   },
@@ -9161,81 +9236,51 @@
     },
     "done": true
   },
-  "minecraft:recipes/misc/netherite_scrap": {
+  "minecraft:recipes/tools/netherite_pickaxe_smithing": {
     "criteria": {
-      "has_ancient_debris": "2026-06-19 14:09:21 +0000"
+      "has_netherite_ingot": "2026-06-19 15:01:33 +0000"
     },
     "done": true
   },
-  "minecraft:recipes/building_blocks/quartz_stairs_from_quartz_block_stonecutting": {
+  "minecraft:adventure/trim_with_any_armor_pattern": {
     "criteria": {
-      "has_quartz_block": "2026-06-19 14:48:27 +0000"
+      "armor_trimmed_minecraft:coast_armor_trim_smithing_template_smithing_trim": "2026-06-19 15:06:41 +0000"
     },
     "done": true
   },
-  "biomesoplenty:recipes/decorations/blackstone_bulb": {
+  "extradelight:cactus_juice": {
     "criteria": {
-      "has_blackstone": "2026-06-19 14:08:48 +0000"
+      "cactus_juice": "2026-06-19 15:11:00 +0000"
     },
     "done": true
   },
-  "minecraft:recipes/redstone/jungle_button": {
+  "biomesoplenty:recipes/misc/magenta_dye_from_wildflower": {
     "criteria": {
-      "has_planks": "2026-06-19 13:58:49 +0000"
+      "has_wildflower": "2026-06-19 15:12:22 +0000"
     },
     "done": true
   },
-  "minecraft:recipes/decorations/polished_blackstone_wall_from_blackstone_stonecutting": {
+  "extradelight:recipes/decorations/jungle_knife_block": {
     "criteria": {
-      "has_blackstone": "2026-06-19 14:08:48 +0000"
+      "jungle_knife_block": "2026-06-19 15:15:23 +0000"
     },
     "done": true
   },
-  "minecraft:recipes/building_blocks/chiseled_polished_blackstone_from_blackstone_stonecutting": {
+  "extradelight:recipes/decorations/jungle_spice_rack_full": {
     "criteria": {
-      "has_blackstone": "2026-06-19 14:08:48 +0000"
+      "jungle_spice_rack_full": "2026-06-19 15:15:23 +0000"
     },
     "done": true
   },
-  "minecraft:recipes/redstone/jungle_fence_gate": {
+  "extradelight:recipes/food/jungle_food_display": {
     "criteria": {
-      "has_planks": "2026-06-19 13:58:49 +0000"
+      "jungle_food_display": "2026-06-19 15:15:23 +0000"
     },
     "done": true
   },
-  "minecraft:recipes/redstone/observer": {
+  "extradelight:recipes/decorations/jungle_spice_rack": {
     "criteria": {
-      "has_quartz": "2026-06-19 14:07:24 +0000"
-    },
-    "done": true
-  },
-  "biomesoplenty:recipes/decorations/blackstone_spines": {
-    "criteria": {
-      "has_blackstone": "2026-06-19 14:08:48 +0000"
-    },
-    "done": true
-  },
-  "minecraft:recipes/building_blocks/smooth_quartz": {
-    "criteria": {
-      "has_quartz_block": "2026-06-19 14:48:27 +0000"
-    },
-    "done": true
-  },
-  "minecraft:recipes/building_blocks/blackstone_slab_from_blackstone_stonecutting": {
-    "criteria": {
-      "has_blackstone": "2026-06-19 14:08:48 +0000"
-    },
-    "done": true
-  },
-  "minecraft:recipes/building_blocks/chiseled_quartz_block": {
-    "criteria": {
-      "has_quartz_block": "2026-06-19 14:48:27 +0000"
-    },
-    "done": true
-  },
-  "minecraft:recipes/building_blocks/polished_blackstone": {
-    "criteria": {
-      "has_blackstone": "2026-06-19 14:08:48 +0000"
+      "jungle_spice_rack": "2026-06-19 15:15:23 +0000"
     },
     "done": true
   },
@@ -9245,21 +9290,1299 @@
     },
     "done": true
   },
-  "farmersdelight:recipes/food/stuffed_potato": {
+  "farmersdelight:recipes/building_blocks/carrot_crate": {
     "criteria": {
-      "has_baked_potato": "2026-06-19 12:51:04 +0000"
+      "has_carrot": "2026-06-19 18:18:31 +0000"
     },
     "done": true
   },
-  "minecraft:recipes/tools/netherite_pickaxe_smithing": {
+  "farmersdelight:recipes/cooking/rabbit_stew": {
     "criteria": {
-      "has_netherite_ingot": "2026-06-19 15:01:33 +0000"
+      "has_any_ingredient": "2026-06-19 18:18:31 +0000"
     },
     "done": true
   },
-  "biomesoplenty:recipes/decorations/blackstone_spines_from_blackstone_stonecutting": {
+  "veggiesdelight:recipes/food/carrot_cake": {
     "criteria": {
-      "has_blackstone": "2026-06-19 14:08:48 +0000"
+      "has_carrot": "2026-06-19 18:18:31 +0000"
+    },
+    "done": true
+  },
+  "farmersdelight:recipes/cooking/vegetable_noodles": {
+    "criteria": {
+      "has_any_ingredient": "2026-06-19 18:18:31 +0000"
+    },
+    "done": true
+  },
+  "large_meals:recipes/food/roasted_mutton_rack_block": {
+    "criteria": {
+      "has_any_ingredient": "2026-06-19 18:18:31 +0000"
+    },
+    "done": true
+  },
+  "farmerscroptopia:recipe/farmersdelight_crafting/rabbit_stew": {
+    "criteria": {
+      "has_the_recipe": "2026-06-19 18:18:31 +0000"
+    },
+    "done": true
+  },
+  "farmerscroptopia:recipe/farmersdelight_crafting/vegetable_noodles": {
+    "criteria": {
+      "has_the_recipe": "2026-06-19 18:18:31 +0000"
+    },
+    "done": true
+  },
+  "veggiesdelight:recipes/cooking/cooking/carrot_juice": {
+    "criteria": {
+      "has_carrot": "2026-06-19 18:18:31 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/transportation/carrot_on_a_stick": {
+    "criteria": {
+      "has_carrot": "2026-06-19 18:18:31 +0000"
+    },
+    "done": true
+  },
+  "create:funnel": {
+    "criteria": {
+      "0": "2026-06-20 05:13:18 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/yellow_dye_from_dandelion": {
+    "criteria": {
+      "has_dandelion": "2026-06-20 05:17:53 +0000"
+    },
+    "done": true
+  },
+  "extradelight:recipes/mortar/dye_yellow": {
+    "criteria": {
+      "Recipes": "2026-06-20 05:17:53 +0000"
+    },
+    "done": true
+  },
+  "extradelight:recipes/food/fruit_wood": {
+    "criteria": {
+      "Recipes": "2026-06-20 05:20:35 +0000"
+    },
+    "done": true
+  },
+  "extradelight:recipes/food/fruit_planks": {
+    "criteria": {
+      "Recipes": "2026-06-20 05:20:35 +0000"
+    },
+    "done": true
+  },
+  "extradelight:recipes/food/currywurst": {
+    "criteria": {
+      "Recipes": "2026-06-20 05:22:54 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/sea_lantern": {
+    "criteria": {
+      "has_prismarine_crystals": "2026-06-20 05:28:15 +0000"
+    },
+    "done": true
+  },
+  "croptopia:recipes/food/raisins_from_grape": {
+    "criteria": {
+      "has_grape": "2026-06-20 05:29:06 +0000"
+    },
+    "done": true
+  },
+  "croptopia:recipes/misc/grape_seed": {
+    "criteria": {
+      "has_grape": "2026-06-20 05:29:06 +0000"
+    },
+    "done": true
+  },
+  "croptopia:recipes/misc/grape_juice": {
+    "criteria": {
+      "has_grape": "2026-06-20 05:29:06 +0000"
+    },
+    "done": true
+  },
+  "croptopia:recipes/food/raisins_from_smoking_grape": {
+    "criteria": {
+      "has_grape": "2026-06-20 05:29:06 +0000"
+    },
+    "done": true
+  },
+  "croptopia:recipes/misc/grape_jam": {
+    "criteria": {
+      "has_grape": "2026-06-20 05:29:06 +0000"
+    },
+    "done": true
+  },
+  "farmerscroptopia:recipe/croptopia_cooking/grape_jam": {
+    "criteria": {
+      "has_the_recipe": "2026-06-20 05:29:06 +0000"
+    },
+    "done": true
+  },
+  "croptopia:recipes/misc/purple_dye": {
+    "criteria": {
+      "has_grape": "2026-06-20 05:29:06 +0000"
+    },
+    "done": true
+  },
+  "croptopia:recipes/misc/apricot_jam": {
+    "criteria": {
+      "has_apricot": "2026-06-20 05:30:03 +0000"
+    },
+    "done": true
+  },
+  "farmerscroptopia:recipe/croptopia_cooking/apricot_jam": {
+    "criteria": {
+      "has_the_recipe": "2026-06-20 05:30:03 +0000"
+    },
+    "done": true
+  },
+  "croptopia:recipes/misc/apricot_sapling": {
+    "criteria": {
+      "has_apricot": "2026-06-20 05:30:03 +0000"
+    },
+    "done": true
+  },
+  "extradelight:recipes/decorations/oak_wreath": {
+    "criteria": {
+      "oak_wreath": "2026-06-20 05:30:35 +0000"
+    },
+    "done": true
+  },
+  "croptopia:recipes/food/popcorn_from_smoking_corn": {
+    "criteria": {
+      "has_corn": "2026-06-20 05:33:50 +0000"
+    },
+    "done": true
+  },
+  "croptopia:recipes/food/popcorn_from_corn": {
+    "criteria": {
+      "has_corn": "2026-06-20 05:33:50 +0000"
+    },
+    "done": true
+  },
+  "croptopia:recipes/misc/corn_seed": {
+    "criteria": {
+      "has_corn": "2026-06-20 05:33:50 +0000"
+    },
+    "done": true
+  },
+  "croptopia:recipes/misc/corn_bread": {
+    "criteria": {
+      "has_corn": "2026-06-20 05:33:50 +0000"
+    },
+    "done": true
+  },
+  "dungeonsdelight:main/use_rancid_reduction": {
+    "criteria": {
+      "rancid_reduction": "2026-06-20 06:01:55 +0000"
+    },
+    "done": true
+  },
+  "alexsdelight:recipes/food/smelting/centipede_leg_from_campfire": {
+    "criteria": {
+      "has_centipede_leg": "2026-06-20 06:11:01 +0000"
+    },
+    "done": true
+  },
+  "alexsdelight:recipes/misc/smelting/centipede_leg_from_smoking": {
+    "criteria": {
+      "has_centipede_leg": "2026-06-20 06:11:01 +0000"
+    },
+    "done": true
+  },
+  "alexsdelight:recipes/misc/smelting/centipede_leg_from_smelting": {
+    "criteria": {
+      "has_centipede_leg": "2026-06-20 06:11:01 +0000"
+    },
+    "done": true
+  },
+  "minecraft:adventure/avoid_vibration": {
+    "criteria": {
+      "avoid_vibration": "2026-06-20 06:12:40 +0000"
+    },
+    "done": true
+  },
+  "minecraft:adventure/kill_mob_near_sculk_catalyst": {
+    "criteria": {
+      "kill_mob_near_sculk_catalyst": "2026-06-20 06:37:35 +0000"
+    },
+    "done": true
+  },
+  "create:recipes/building_blocks/polished_cut_limestone_stairs_from_stone_types_limestone_stonecutting": {
+    "criteria": {
+      "has_stone_types_limestone": "2026-06-20 06:38:19 +0000"
+    },
+    "done": true
+  },
+  "create:recipes/building_blocks/cut_limestone_stairs_from_stone_types_limestone_stonecutting": {
+    "criteria": {
+      "has_stone_types_limestone": "2026-06-20 06:38:19 +0000"
+    },
+    "done": true
+  },
+  "create:recipes/building_blocks/cut_limestone_brick_slab_from_stone_types_limestone_stonecutting": {
+    "criteria": {
+      "has_stone_types_limestone": "2026-06-20 06:38:19 +0000"
+    },
+    "done": true
+  },
+  "create:recipes/building_blocks/cut_limestone_wall_from_stone_types_limestone_stonecutting": {
+    "criteria": {
+      "has_stone_types_limestone": "2026-06-20 06:38:19 +0000"
+    },
+    "done": true
+  },
+  "create:recipes/building_blocks/polished_cut_limestone_wall_from_stone_types_limestone_stonecutting": {
+    "criteria": {
+      "has_stone_types_limestone": "2026-06-20 06:38:19 +0000"
+    },
+    "done": true
+  },
+  "create:recipes/building_blocks/cut_limestone_bricks_from_stone_types_limestone_stonecutting": {
+    "criteria": {
+      "has_stone_types_limestone": "2026-06-20 06:38:19 +0000"
+    },
+    "done": true
+  },
+  "create:recipes/building_blocks/limestone_from_stone_types_limestone_stonecutting": {
+    "criteria": {
+      "has_stone_types_limestone": "2026-06-20 06:38:19 +0000"
+    },
+    "done": true
+  },
+  "create:recipes/building_blocks/limestone_pillar_from_stone_types_limestone_stonecutting": {
+    "criteria": {
+      "has_stone_types_limestone": "2026-06-20 06:38:19 +0000"
+    },
+    "done": true
+  },
+  "create:recipes/building_blocks/cut_limestone_from_stone_types_limestone_stonecutting": {
+    "criteria": {
+      "has_stone_types_limestone": "2026-06-20 06:38:19 +0000"
+    },
+    "done": true
+  },
+  "create:recipes/building_blocks/small_limestone_brick_stairs_from_stone_types_limestone_stonecutting": {
+    "criteria": {
+      "has_stone_types_limestone": "2026-06-20 06:38:19 +0000"
+    },
+    "done": true
+  },
+  "create:recipes/building_blocks/small_limestone_brick_slab_from_stone_types_limestone_stonecutting": {
+    "criteria": {
+      "has_stone_types_limestone": "2026-06-20 06:38:19 +0000"
+    },
+    "done": true
+  },
+  "create:recipes/building_blocks/cut_limestone_slab_from_stone_types_limestone_stonecutting": {
+    "criteria": {
+      "has_stone_types_limestone": "2026-06-20 06:38:19 +0000"
+    },
+    "done": true
+  },
+  "create:recipes/building_blocks/cut_limestone_brick_stairs_from_stone_types_limestone_stonecutting": {
+    "criteria": {
+      "has_stone_types_limestone": "2026-06-20 06:38:19 +0000"
+    },
+    "done": true
+  },
+  "create:recipes/building_blocks/cut_limestone_brick_wall_from_stone_types_limestone_stonecutting": {
+    "criteria": {
+      "has_stone_types_limestone": "2026-06-20 06:38:19 +0000"
+    },
+    "done": true
+  },
+  "create:recipes/building_blocks/polished_cut_limestone_from_stone_types_limestone_stonecutting": {
+    "criteria": {
+      "has_stone_types_limestone": "2026-06-20 06:38:19 +0000"
+    },
+    "done": true
+  },
+  "create:recipes/building_blocks/small_limestone_bricks_from_stone_types_limestone_stonecutting": {
+    "criteria": {
+      "has_stone_types_limestone": "2026-06-20 06:38:19 +0000"
+    },
+    "done": true
+  },
+  "create:recipes/building_blocks/small_limestone_brick_wall_from_stone_types_limestone_stonecutting": {
+    "criteria": {
+      "has_stone_types_limestone": "2026-06-20 06:38:19 +0000"
+    },
+    "done": true
+  },
+  "create:recipes/building_blocks/layered_limestone_from_stone_types_limestone_stonecutting": {
+    "criteria": {
+      "has_stone_types_limestone": "2026-06-20 06:38:19 +0000"
+    },
+    "done": true
+  },
+  "create:recipes/building_blocks/polished_cut_limestone_slab_from_stone_types_limestone_stonecutting": {
+    "criteria": {
+      "has_stone_types_limestone": "2026-06-20 06:38:19 +0000"
+    },
+    "done": true
+  },
+  "createdeco:recipes/building_blocks/pearl_bricks": {
+    "criteria": {
+      "has_item": "2026-06-20 06:38:19 +0000"
+    },
+    "done": true
+  },
+  "biomesoplenty:recipes/decorations/brimstone_cluster": {
+    "criteria": {
+      "has_brimstone": "2026-06-20 06:58:22 +0000"
+    },
+    "done": true
+  },
+  "biomesoplenty:recipes/building_blocks/brimstone_brick_stairs_from_brimstone_stonecutting": {
+    "criteria": {
+      "has_brimstone": "2026-06-20 06:58:22 +0000"
+    },
+    "done": true
+  },
+  "biomesoplenty:recipes/decorations/brimstone_bud_from_brimstone_stonecutting": {
+    "criteria": {
+      "has_brimstone": "2026-06-20 06:58:22 +0000"
+    },
+    "done": true
+  },
+  "biomesoplenty:recipes/building_blocks/brimstone_brick_slab_from_brimstone_stonecutting": {
+    "criteria": {
+      "has_brimstone": "2026-06-20 06:58:22 +0000"
+    },
+    "done": true
+  },
+  "biomesoplenty:recipes/decorations/brimstone_fumarole": {
+    "criteria": {
+      "has_brimstone": "2026-06-20 06:58:22 +0000"
+    },
+    "done": true
+  },
+  "biomesoplenty:recipes/decorations/brimstone_brick_wall_from_brimstone_stonecutting": {
+    "criteria": {
+      "has_brimstone": "2026-06-20 06:58:22 +0000"
+    },
+    "done": true
+  },
+  "biomesoplenty:recipes/decorations/brimstone_bud": {
+    "criteria": {
+      "has_brimstone": "2026-06-20 06:58:22 +0000"
+    },
+    "done": true
+  },
+  "biomesoplenty:recipes/building_blocks/brimstone_bricks_from_brimstone_stonecutting": {
+    "criteria": {
+      "has_brimstone": "2026-06-20 06:58:22 +0000"
+    },
+    "done": true
+  },
+  "biomesoplenty:recipes/building_blocks/brimstone_bricks": {
+    "criteria": {
+      "has_brimstone": "2026-06-20 06:58:22 +0000"
+    },
+    "done": true
+  },
+  "biomesoplenty:recipes/building_blocks/chiseled_brimstone_bricks_from_brimstone_stonecutting": {
+    "criteria": {
+      "has_brimstone": "2026-06-20 06:58:22 +0000"
+    },
+    "done": true
+  },
+  "biomesoplenty:recipes/decorations/brimstone_cluster_from_brimstone_stonecutting": {
+    "criteria": {
+      "has_brimstone": "2026-06-20 06:58:22 +0000"
+    },
+    "done": true
+  },
+  "biomesoplenty:recipes/building_blocks/rose_quartz_block": {
+    "criteria": {
+      "has_rose_quartz_chunk": "2026-06-20 07:03:55 +0000"
+    },
+    "done": true
+  },
+  "minecraft:nether/distract_piglin": {
+    "criteria": {
+      "distract_piglin": "2026-06-20 07:19:06 +0000"
+    },
+    "done": true
+  },
+  "mynethersdelight:recipes/misc/crafting/red_loin_on_a_stick": {
+    "criteria": {
+      "has_hoglin_loin": "2026-06-20 07:19:58 +0000"
+    },
+    "done": true
+  },
+  "minecraft:nether/obtain_crying_obsidian": {
+    "criteria": {
+      "crying_obsidian": "2026-06-20 07:19:58 +0000"
+    },
+    "done": true
+  },
+  "mynethersdelight:recipes/cooking/spicy_noodle_soup": {
+    "criteria": {
+      "has_any_ingredient": "2026-06-20 07:19:58 +0000"
+    },
+    "done": true
+  },
+  "mynethersdelight:recipes/food/hoglin_loin_cooking": {
+    "criteria": {
+      "hoglin_loin": "2026-06-20 07:19:58 +0000"
+    },
+    "done": true
+  },
+  "mynethersdelight:recipes/misc/crafting/nether_burger": {
+    "criteria": {
+      "has_hoglin_loin": "2026-06-20 07:19:58 +0000"
+    },
+    "done": true
+  },
+  "mynethersdelight:recipes/food/hoglin_loin_from_campfire_cooking": {
+    "criteria": {
+      "hoglin_loin": "2026-06-20 07:19:58 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/respawn_anchor": {
+    "criteria": {
+      "has_obsidian": "2026-06-20 07:19:58 +0000"
+    },
+    "done": true
+  },
+  "mynethersdelight:recipes/misc/crafting/stuffed_pepper": {
+    "criteria": {
+      "has_pepper": "2026-06-20 07:19:58 +0000"
+    },
+    "done": true
+  },
+  "mynethersdelight:recipes/cooking/spicy_hoglin_stew": {
+    "criteria": {
+      "has_any_ingredient": "2026-06-20 07:19:58 +0000"
+    },
+    "done": true
+  },
+  "mynethersdelight:recipes/food/hoglin_loin_from_smoking": {
+    "criteria": {
+      "hoglin_loin": "2026-06-20 07:19:58 +0000"
+    },
+    "done": true
+  },
+  "mynethersdelight:recipes/misc/crafting/blue_tenderloin_steak": {
+    "criteria": {
+      "has_hoglin_loin": "2026-06-20 07:19:58 +0000"
+    },
+    "done": true
+  },
+  "mynethersdelight:recipes/cooking/fried_hoglin_chop": {
+    "criteria": {
+      "has_any_ingredient": "2026-06-20 07:19:58 +0000"
+    },
+    "done": true
+  },
+  "mynethersdelight:recipes/misc/crafting/bullet_papper_crate_alt": {
+    "criteria": {
+      "has_pepper": "2026-06-20 07:19:58 +0000"
+    },
+    "done": true
+  },
+  "mynethersdelight:recipes/building_blocks/crafting/bullet_papper_crate": {
+    "criteria": {
+      "has_pepper": "2026-06-20 07:19:58 +0000"
+    },
+    "done": true
+  },
+  "mynethersdelight:recipes/cooking/hot_wings": {
+    "criteria": {
+      "has_any_ingredient": "2026-06-20 07:19:58 +0000"
+    },
+    "done": true
+  },
+  "mynethersdelight:recipes/cooking/spicy_curry": {
+    "criteria": {
+      "has_any_ingredient": "2026-06-20 07:19:58 +0000"
+    },
+    "done": true
+  },
+  "extradelight:recipes/food/mushroom_burger": {
+    "criteria": {
+      "Recipes": "2026-06-20 07:20:17 +0000"
+    },
+    "done": true
+  },
+  "fungidelight:recipes/building_blocks/red_mushroom_crate": {
+    "criteria": {
+      "has_red_mushroom": "2026-06-20 07:20:17 +0000"
+    },
+    "done": true
+  },
+  "farmers_sandwiches:recipes/mushroom_mixture_recipe": {
+    "criteria": {
+      "has_ingredient_1": "2026-06-20 07:20:17 +0000"
+    },
+    "done": true
+  },
+  "farmerscroptopia:recipe/farmersdelight_crafting/mushroom_stew": {
+    "criteria": {
+      "has_the_recipe": "2026-06-20 07:20:17 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/food/mushroom_stew": {
+    "criteria": {
+      "has_red_mushroom": "2026-06-20 07:20:17 +0000"
+    },
+    "done": true
+  },
+  "farmersdelight:recipes/cooking/mushroom_stew": {
+    "criteria": {
+      "has_any_ingredient": "2026-06-20 07:20:17 +0000"
+    },
+    "done": true
+  },
+  "fungidelight:recipes/cooking/cooking/pork_marsala_with_mushrooms": {
+    "criteria": {
+      "has_red_mushroom": "2026-06-20 07:20:17 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/bowl": {
+    "criteria": {
+      "has_red_mushroom": "2026-06-20 07:20:17 +0000"
+    },
+    "done": true
+  },
+  "extradelight:recipes/food/red_mushroom_to_block": {
+    "criteria": {
+      "red_mushroom": "2026-06-20 07:20:17 +0000"
+    },
+    "done": true
+  },
+  "extradelight:recipes/cooking/stuffed_mushroom": {
+    "criteria": {
+      "stuffed_mushroom": "2026-06-20 07:20:17 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/nether_bricks": {
+    "criteria": {
+      "has_nether_brick": "2026-06-20 07:20:40 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/soul_campfire": {
+    "criteria": {
+      "has_soul_sand": "2026-06-20 07:20:40 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/soul_torch": {
+    "criteria": {
+      "has_soul_sand": "2026-06-20 07:20:40 +0000"
+    },
+    "done": true
+  },
+  "create:recipes/misc/smelting/scoria": {
+    "criteria": {
+      "has_item": "2026-06-20 07:20:40 +0000"
+    },
+    "done": true
+  },
+  "mynethersdelight:recipes/building_blocks/crafting/hoglin_trophy": {
+    "criteria": {
+      "has_hoglin_hide": "2026-06-20 07:25:17 +0000"
+    },
+    "done": true
+  },
+  "mynethersdelight:recipes/misc/crafting/raw_stuffed_hoglin": {
+    "criteria": {
+      "has_hoglin_hide": "2026-06-20 07:25:17 +0000"
+    },
+    "done": true
+  },
+  "mynethersdelight:recipes/cooking/deviled_egg": {
+    "criteria": {
+      "has_any_ingredient": "2026-06-20 07:26:32 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/brewing/magma_cream": {
+    "criteria": {
+      "has_blaze_powder": "2026-06-20 07:28:32 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/fire_charge": {
+    "criteria": {
+      "has_blaze_powder": "2026-06-20 07:28:32 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/ender_eye": {
+    "criteria": {
+      "has_blaze_powder": "2026-06-20 07:28:32 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/end_crystal": {
+    "criteria": {
+      "has_ender_eye": "2026-06-20 07:28:35 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/ender_chest": {
+    "criteria": {
+      "has_ender_eye": "2026-06-20 07:28:35 +0000"
+    },
+    "done": true
+  },
+  "croptopia:recipes/misc/lime_sapling": {
+    "criteria": {
+      "has_lime": "2026-06-20 07:33:05 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/mossy_stone_brick_wall": {
+    "criteria": {
+      "has_mossy_stone_bricks": "2026-06-20 07:38:50 +0000"
+    },
+    "done": true
+  },
+  "minecraft:story/follow_ender_eye": {
+    "criteria": {
+      "in_stronghold": "2026-06-20 07:38:50 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/mossy_stone_brick_stairs": {
+    "criteria": {
+      "has_mossy_stone_bricks": "2026-06-20 07:38:50 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/mossy_stone_brick_slab": {
+    "criteria": {
+      "has_mossy_stone_bricks": "2026-06-20 07:38:50 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/mossy_stone_brick_stairs_from_mossy_stone_brick_stonecutting": {
+    "criteria": {
+      "has_mossy_stone_bricks": "2026-06-20 07:38:50 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/mossy_stone_brick_slab_from_mossy_stone_brick_stonecutting": {
+    "criteria": {
+      "has_mossy_stone_bricks": "2026-06-20 07:38:50 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/mossy_stone_brick_wall_from_mossy_stone_brick_stonecutting": {
+    "criteria": {
+      "has_mossy_stone_bricks": "2026-06-20 07:38:50 +0000"
+    },
+    "done": true
+  },
+  "copycats:recipes/misc/crafting/copycat_iron_door": {
+    "criteria": {
+      "has_item": "2026-06-20 07:39:19 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/eye_armor_trim_smithing_template_smithing_trim": {
+    "criteria": {
+      "has_smithing_trim_template": "2026-06-20 07:45:52 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/eye_armor_trim_smithing_template": {
+    "criteria": {
+      "has_eye_armor_trim_smithing_template": "2026-06-20 07:45:52 +0000"
+    },
+    "done": true
+  },
+  "dndesires:recipes/misc/crafting/multimeter": {
+    "criteria": {
+      "has_compass": "2026-06-20 07:45:56 +0000"
+    },
+    "done": true
+  },
+  "dndesires:recipes/misc/crafting/multimeter_stress": {
+    "criteria": {
+      "has_compass": "2026-06-20 07:45:56 +0000"
+    },
+    "done": true
+  },
+  "dndesires:recipes/misc/crafting/multimeter_speed": {
+    "criteria": {
+      "has_compass": "2026-06-20 07:45:56 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/map": {
+    "criteria": {
+      "has_compass": "2026-06-20 07:45:56 +0000"
+    },
+    "done": true
+  },
+  "minecraft:story/enter_the_end": {
+    "criteria": {
+      "entered_end": "2026-06-20 07:52:56 +0000"
+    },
+    "done": true
+  },
+  "minecraft:end/root": {
+    "criteria": {
+      "entered_end": "2026-06-20 07:52:56 +0000"
+    },
+    "done": true
+  },
+  "casualnessdelight:recipes/decorations/deep_frying_pan": {
+    "criteria": {
+      "has_iron_bars": "2026-06-20 07:54:50 +0000"
+    },
+    "done": true
+  },
+  "minecraft:end/kill_dragon": {
+    "criteria": {
+      "killed_dragon": "2026-06-20 08:00:04 +0000"
+    },
+    "done": true
+  },
+  "minecraft:end/enter_end_gateway": {
+    "criteria": {
+      "entered_end_gateway": "2026-06-20 08:01:08 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/end_stone_brick_slab_from_end_stone_stonecutting": {
+    "criteria": {
+      "has_end_stone": "2026-06-20 08:01:29 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/end_stone_brick_wall_from_end_stone_stonecutting": {
+    "criteria": {
+      "has_end_stone": "2026-06-20 08:01:29 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/end_stone_bricks": {
+    "criteria": {
+      "has_end_stone": "2026-06-20 08:01:29 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/end_stone_bricks_from_end_stone_stonecutting": {
+    "criteria": {
+      "has_end_stone": "2026-06-20 08:01:29 +0000"
+    },
+    "done": true
+  },
+  "supplementaries:recipe/end_stone_lamp": {
+    "criteria": {
+      "has_item_minecraft_end_stone_1": "2026-06-20 08:01:29 +0000"
+    },
+    "done": true
+  },
+  "extradelight:recipes/food/pestle_endstone": {
+    "criteria": {
+      "Recipes": "2026-06-20 08:01:29 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/end_stone_brick_stairs_from_end_stone_stonecutting": {
+    "criteria": {
+      "has_end_stone": "2026-06-20 08:01:29 +0000"
+    },
+    "done": true
+  },
+  "minecraft:end/find_end_city": {
+    "criteria": {
+      "in_city": "2026-06-20 08:14:11 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/shulker_box": {
+    "criteria": {
+      "has_shulker_shell": "2026-06-20 08:14:22 +0000"
+    },
+    "done": true
+  },
+  "minecraft:end/elytra": {
+    "criteria": {
+      "elytra": "2026-06-20 08:14:25 +0000"
+    },
+    "done": true
+  },
+  "minecraft:nether/brew_potion": {
+    "criteria": {
+      "potion": "2026-06-20 08:14:42 +0000"
+    },
+    "done": true
+  },
+  "dndesires:recipes/misc/crafting/fan_catalyst/dragon_breathing_sail": {
+    "criteria": {
+      "has_dragon_head": "2026-06-20 08:15:14 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/purpur_pillar_from_purpur_block_stonecutting": {
+    "criteria": {
+      "has_purpur_block": "2026-06-20 08:25:05 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/purpur_slab_from_purpur_block_stonecutting": {
+    "criteria": {
+      "has_purpur_block": "2026-06-20 08:25:05 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/purpur_slab": {
+    "criteria": {
+      "has_purpur_block": "2026-06-20 08:25:05 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/purpur_pillar": {
+    "criteria": {
+      "has_purpur_block": "2026-06-20 08:25:05 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/purpur_stairs": {
+    "criteria": {
+      "has_purpur_block": "2026-06-20 08:25:05 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/purpur_stairs_from_purpur_block_stonecutting": {
+    "criteria": {
+      "has_purpur_block": "2026-06-20 08:25:05 +0000"
+    },
+    "done": true
+  },
+  "minecraft:nether/find_bastion": {
+    "criteria": {
+      "bastion": "2026-06-20 08:51:49 +0000"
+    },
+    "done": true
+  },
+  "minecraft:nether/loot_bastion": {
+    "criteria": {
+      "loot_bastion_other": "2026-06-20 08:53:32 +0000"
+    },
+    "done": true
+  },
+  "farmersdelight:recipes/food/horse_feed": {
+    "criteria": {
+      "has_golden_carrot": "2026-06-20 08:53:42 +0000"
+    },
+    "done": true
+  },
+  "dungeonsdelight:recipes/monster_cooking/guardian_angel_block": {
+    "criteria": {
+      "has_golden_carrot": "2026-06-20 08:53:42 +0000"
+    },
+    "done": true
+  },
+  "extradelight:recipes/food/golden_carrot_to_block": {
+    "criteria": {
+      "golden_carrot": "2026-06-20 08:53:42 +0000"
+    },
+    "done": true
+  },
+  "mynethersdelight:recipes/misc/crafting/rock_soup": {
+    "criteria": {
+      "has_magma_cream": "2026-06-20 08:53:45 +0000"
+    },
+    "done": true
+  },
+  "mynethersdelight:recipes/cooking/rock_soup": {
+    "criteria": {
+      "has_any_ingredient": "2026-06-20 08:53:45 +0000"
+    },
+    "done": true
+  },
+  "mynethersdelight:recipes/misc/crafting/magma_cake_alt": {
+    "criteria": {
+      "has_magma_cream": "2026-06-20 08:53:45 +0000"
+    },
+    "done": true
+  },
+  "mynethersdelight:recipes/misc/crafting/burnt_roll": {
+    "criteria": {
+      "has_magma_cream": "2026-06-20 08:53:45 +0000"
+    },
+    "done": true
+  },
+  "mynethersdelight:recipes/misc/crafting/magma_cake": {
+    "criteria": {
+      "has_magma_cream": "2026-06-20 08:53:45 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/magma_block": {
+    "criteria": {
+      "has_magma_cream": "2026-06-20 08:53:45 +0000"
+    },
+    "done": true
+  },
+  "mynethersdelight:recipes/cooking/burn_roll": {
+    "criteria": {
+      "has_any_ingredient": "2026-06-20 08:53:45 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/polished_blackstone_brick_slab": {
+    "criteria": {
+      "has_polished_blackstone_bricks": "2026-06-20 08:54:33 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/polished_blackstone_brick_stairs_from_polished_blackstone_bricks_stonecutting": {
+    "criteria": {
+      "has_polished_blackstone_bricks": "2026-06-20 08:54:33 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/polished_blackstone_brick_slab_from_polished_blackstone_bricks_stonecutting": {
+    "criteria": {
+      "has_polished_blackstone_bricks": "2026-06-20 08:54:33 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/polished_blackstone_brick_wall": {
+    "criteria": {
+      "has_polished_blackstone_bricks": "2026-06-20 08:54:33 +0000"
+    },
+    "done": true
+  },
+  "supplementaries:recipe/stonecutting/blackstone_tile": {
+    "criteria": {
+      "has_item_minecraft_polished_blackstone_bricks_1": "2026-06-20 08:54:33 +0000"
+    },
+    "done": true
+  },
+  "supplementaries:recipe/blackstone_tile": {
+    "criteria": {
+      "has_item_minecraft_polished_blackstone_bricks_1": "2026-06-20 08:54:33 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/cracked_polished_blackstone_bricks": {
+    "criteria": {
+      "has_polished_blackstone_bricks": "2026-06-20 08:54:33 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/polished_blackstone_brick_stairs": {
+    "criteria": {
+      "has_polished_blackstone_bricks": "2026-06-20 08:54:33 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/polished_blackstone_brick_wall_from_polished_blackstone_bricks_stonecutting": {
+    "criteria": {
+      "has_polished_blackstone_bricks": "2026-06-20 08:54:33 +0000"
+    },
+    "done": true
+  },
+  "minecraft:nether/return_to_sender": {
+    "criteria": {
+      "killed_ghast": "2026-06-20 08:57:12 +0000"
+    },
+    "done": true
+  },
+  "extradelight:recipes/food/pestle_basalt": {
+    "criteria": {
+      "Recipes": "2026-06-20 09:02:30 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/smooth_basalt": {
+    "criteria": {
+      "has_basalt": "2026-06-20 09:02:30 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/polished_basalt": {
+    "criteria": {
+      "has_basalt": "2026-06-20 09:02:30 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/polished_basalt_from_basalt_stonecutting": {
+    "criteria": {
+      "has_basalt": "2026-06-20 09:02:30 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/netherite_upgrade_smithing_template": {
+    "criteria": {
+      "has_netherite_upgrade_smithing_template": "2026-06-20 09:03:41 +0000"
+    },
+    "done": true
+  },
+  "mynethersdelight:recipes/building_blocks/crafting/zoglin_trophy": {
+    "criteria": {
+      "has_hoglin_trophy": "2026-06-20 09:03:43 +0000"
+    },
+    "done": true
+  },
+  "mynethersdelight:recipes/building_blocks/crafting/waxed_hoglin_trophy": {
+    "criteria": {
+      "has_hoglin_trophy": "2026-06-20 09:03:43 +0000"
+    },
+    "done": true
+  },
+  "create_dragons_plus:recipes/blaze_upgrade_smithing_template": {
+    "criteria": {
+      "has_template": "2026-06-20 09:03:49 +0000"
+    },
+    "done": true
+  },
+  "create:recipes/combat/crafting/appliances/netherite_backtank_from_netherite": {
+    "criteria": {
+      "has_item": "2026-06-20 09:17:36 +0000"
+    },
+    "done": true
+  },
+  "create:recipes/combat/crafting/appliances/netherite_diving_boots_from_netherite": {
+    "criteria": {
+      "has_item": "2026-06-20 09:17:38 +0000"
+    },
+    "done": true
+  },
+  "create:recipes/combat/crafting/appliances/netherite_diving_helmet_from_netherite": {
+    "criteria": {
+      "has_item": "2026-06-20 09:17:41 +0000"
+    },
+    "done": true
+  },
+  "minecraft:nether/netherite_armor": {
+    "criteria": {
+      "netherite_armor": "2026-06-20 09:17:41 +0000"
+    },
+    "done": true
+  },
+  "create_enchantment_industry:spirit_taking": {
+    "criteria": {
+      "0": "2026-06-20 09:19:41 +0000"
+    },
+    "done": true
+  },
+  "farmersdelight:recipes/building_blocks/rice_bale": {
+    "criteria": {
+      "has_rice_panicle": "2026-06-20 09:23:51 +0000"
+    },
+    "done": true
+  },
+  "farmersdelight:recipes/food/rice": {
+    "criteria": {
+      "has_rice_panicle": "2026-06-20 09:23:51 +0000"
+    },
+    "done": true
+  },
+  "biomesoplenty:recipes/building_blocks/empyreal_planks": {
+    "criteria": {
+      "has_logs": "2026-06-20 09:25:53 +0000"
+    },
+    "done": true
+  },
+  "biomesoplenty:recipes/building_blocks/empyreal_wood": {
+    "criteria": {
+      "has_log": "2026-06-20 09:25:53 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/end_stone_brick_slab": {
+    "criteria": {
+      "has_end_stone_bricks": "2026-06-20 09:36:15 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/end_stone_brick_stairs": {
+    "criteria": {
+      "has_end_stone_bricks": "2026-06-20 09:36:15 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/end_stone_brick_stairs_from_end_stone_brick_stonecutting": {
+    "criteria": {
+      "has_end_stone_brick": "2026-06-20 09:36:15 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/end_stone_brick_wall": {
+    "criteria": {
+      "has_end_stone_bricks": "2026-06-20 09:36:15 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/end_stone_brick_slab_from_end_stone_brick_stonecutting": {
+    "criteria": {
+      "has_end_stone_brick": "2026-06-20 09:36:15 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/end_stone_brick_wall_from_end_stone_brick_stonecutting": {
+    "criteria": {
+      "has_end_stone_brick": "2026-06-20 09:36:15 +0000"
+    },
+    "done": true
+  },
+  "cataclysm:find_ruined_citadel": {
+    "criteria": {
+      "citadel": "2026-06-20 09:41:00 +0000"
+    },
+    "done": true
+  },
+  "cataclysm:kill_ender_golem": {
+    "criteria": {
+      "endergolem": "2026-06-20 09:42:44 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/spire_armor_trim_smithing_template": {
+    "criteria": {
+      "has_spire_armor_trim_smithing_template": "2026-06-20 09:44:06 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/spire_armor_trim_smithing_template_smithing_trim": {
+    "criteria": {
+      "has_smithing_trim_template": "2026-06-20 09:44:06 +0000"
+    },
+    "done": true
+  },
+  "alexsmobs:alexsmobs/cosmic_cod": {
+    "criteria": {
+      "capsid": "2026-06-20 09:48:22 +0000"
+    },
+    "done": true
+  },
+  "cataclysm:find_burning_arena": {
+    "criteria": {
+      "arena": "2026-06-20 14:05:15 +0000"
+    },
+    "done": true
+  },
+  "alexsmobs:alexsmobs/straddler": {
+    "criteria": {
+      "killed_by": "2026-06-20 14:10:42 +0000"
+    },
+    "done": true
+  },
+  "farmers_sandwiches:recipes/crimson_pepper_smoking": {
+    "criteria": {
+      "has_ingredient_0": "2026-06-20 14:16:27 +0000"
+    },
+    "done": true
+  },
+  "farmers_sandwiches:recipes/crimson_pepper_smelting": {
+    "criteria": {
+      "has_ingredient_0": "2026-06-20 14:16:27 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/food/cooked_porkchop": {
+    "criteria": {
+      "has_porkchop": "2026-06-20 14:18:59 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/food/cooked_porkchop_from_smoking": {
+    "criteria": {
+      "has_porkchop": "2026-06-20 14:18:59 +0000"
+    },
+    "done": true
+  },
+  "farmersdelight:recipes/cooking/noodle_soup": {
+    "criteria": {
+      "has_any_ingredient": "2026-06-20 14:18:59 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/food/cooked_porkchop_from_campfire_cooking": {
+    "criteria": {
+      "has_porkchop": "2026-06-20 14:18:59 +0000"
+    },
+    "done": true
+  },
+  "farmersdelight:recipes/cooking/pumpkin_soup": {
+    "criteria": {
+      "has_any_ingredient": "2026-06-20 14:18:59 +0000"
+    },
+    "done": true
+  },
+  "farmerscroptopia:recipe/farmersdelight_crafting/pumpkin_soup": {
+    "criteria": {
+      "has_the_recipe": "2026-06-20 14:18:59 +0000"
+    },
+    "done": true
+  },
+  "farmerscroptopia:recipe/farmersdelight_crafting/noodle_soup": {
+    "criteria": {
+      "has_the_recipe": "2026-06-20 14:18:59 +0000"
+    },
+    "done": true
+  },
+  "farmersdelight:main/get_ham": {
+    "criteria": {
+      "ham": "2026-06-20 14:19:00 +0000"
+    },
+    "done": true
+  },
+  "farmersdelight:recipes/food/smoked_ham": {
+    "criteria": {
+      "has_ham": "2026-06-20 14:19:00 +0000"
+    },
+    "done": true
+  },
+  "extradelight:recipes/cooking/honey_ham": {
+    "criteria": {
+      "honey_ham": "2026-06-20 14:19:00 +0000"
+    },
+    "done": true
+  },
+  "extradelight:recipes/decorations/hanging_ham": {
+    "criteria": {
+      "Recipes": "2026-06-20 14:19:00 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/snout_armor_trim_smithing_template": {
+    "criteria": {
+      "has_snout_armor_trim_smithing_template": "2026-06-20 14:19:30 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/snout_armor_trim_smithing_template_smithing_trim": {
+    "criteria": {
+      "has_smithing_trim_template": "2026-06-20 14:19:30 +0000"
+    },
+    "done": true
+  },
+  "extradelight:recipes/mortar/oil_seeds": {
+    "criteria": {
+      "Recipes": "2026-06-20 14:19:51 +0000"
+    },
+    "done": true
+  },
+  "casualnessdelight:recipes/food/quiche_lorraine": {
+    "criteria": {
+      "has_smoked_ham": "2026-06-20 14:21:50 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/redstone/redstone_lamp": {
+    "criteria": {
+      "has_glowstone": "2026-06-20 14:21:53 +0000"
     },
     "done": true
   },
